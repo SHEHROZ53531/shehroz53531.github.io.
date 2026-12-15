@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Muhammad Shahroz Khalid | Portfolio</title>
-    <meta name="description" content="Welcome to Muhammad Shahroz Khalid's portfolio website showcasing engineering projects, skills, and work.">
+    <meta name="description" content="Welcome to Muhammad Shahroz Khalid's portfolio website showcasing AI/ML engineering projects, skills, and work.">
     
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
@@ -103,6 +103,7 @@
         .skill-card:hover { transform: translateY(-4px) scale(1.02); background: rgba(82,51,255,0.12); border-color: rgba(82,51,255,0.3); color: #fff; box-shadow: 0 10px 25px rgba(82,51,255,0.2); }
         .carousel-btn { background: rgba(20,20,40,0.9); border: 1px solid rgba(255,255,255,0.12); backdrop-filter: blur(10px); transition: all 0.2s; }
         .carousel-btn:hover { background: rgba(82,51,255,0.3); border-color: rgba(82,51,255,0.5); transform: translateY(-50%) scale(1.1); }
+        .dot.active { background: var(--teal); width: 18px; }
 
         .typing::after { content: '|'; animation: blink 0.9s infinite; color: rgba(255,255,255,0.6); }
         @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
@@ -165,13 +166,14 @@
                 <span class="nav-name">Shahroz Khalid</span>
             </a>
             <div class="hidden md:flex space-x-1">
-                <a href="#home" class="text-sm font-medium text-slate-300 px-4 py-2 hover:text-white transition">Home</a>
-                <a href="#about" class="text-sm font-medium text-slate-300 px-4 py-2 hover:text-white transition">About</a>
-                <a href="#experience" class="text-sm font-medium text-slate-300 px-4 py-2 hover:text-white transition">Experience</a>
-                <a href="#education" class="text-sm font-medium text-slate-300 px-4 py-2 hover:text-white transition">Education</a>
-                <a href="#projects" class="text-sm font-medium text-slate-300 px-4 py-2 hover:text-white transition">Projects</a>
-                <a href="#skills" class="text-sm font-medium text-slate-300 px-4 py-2 hover:text-white transition">Skills</a>
-                <a href="#contact" class="text-sm font-medium text-slate-300 px-4 py-2 hover:text-white transition">Contact</a>
+                <a href="#home" class="text-sm font-medium text-slate-300 px-3 py-2 hover:text-white transition">Home</a>
+                <a href="#about" class="text-sm font-medium text-slate-300 px-3 py-2 hover:text-white transition">About</a>
+                <a href="#experience" class="text-sm font-medium text-slate-300 px-3 py-2 hover:text-white transition">Experience</a>
+                <a href="#education" class="text-sm font-medium text-slate-300 px-3 py-2 hover:text-white transition">Education</a>
+                <a href="#projects" class="text-sm font-medium text-slate-300 px-3 py-2 hover:text-white transition">Projects</a>
+                <a href="#skills" class="text-sm font-medium text-slate-300 px-3 py-2 hover:text-white transition">Skills</a>
+                <a href="#certifications" class="text-sm font-medium text-slate-300 px-3 py-2 hover:text-white transition">Certifications</a>
+                <a href="#contact" class="text-sm font-medium text-slate-300 px-3 py-2 hover:text-white transition">Contact</a>
             </div>
             <div class="md:hidden">
                 <button id="menu-btn" class="flex flex-col gap-1.5 focus:outline-none">
@@ -188,6 +190,7 @@
             <a href="#education" class="block py-2 text-slate-300 hover:text-teal-400">Education</a>
             <a href="#projects" class="block py-2 text-slate-300 hover:text-teal-400">Projects</a>
             <a href="#skills" class="block py-2 text-slate-300 hover:text-teal-400">Skills</a>
+            <a href="#certifications" class="block py-2 text-slate-300 hover:text-teal-400">Certifications</a>
             <a href="#contact" class="block py-2 text-slate-300 hover:text-teal-400">Contact</a>
         </div>
     </nav>
@@ -205,12 +208,12 @@
                         <span class="typing hero-name">Muhammad Shahroz Khalid</span>
                     </h2>
                     <p class="text-slate-400 font-light text-base md:text-lg max-w-xl leading-relaxed">
-                        Results-driven Computer Science undergraduate with hands-on experience in Artificial Intelligence, Machine Learning, Deep Learning, Mobile Applications, and Software Development.
+                        Computer Science undergraduate with hands-on experience in Software Development, Machine Learning, Flutter, and Backend Development. Passionate about Agentic AI, LLMs, Multimodal RAG, and scalable backend applications.
                     </p>
                     <div class="flex flex-wrap gap-2">
-                        <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded">AI/ML Engineer</span>
-                        <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded">Backend Developer</span>
-                        <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded">Proficient in Python • Java • Flutter • C++</span>
+                        <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded">AI/ML &amp; Data Science</span>
+                        <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded">Agentic AI &amp; LLMs</span>
+                        <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-3 py-1 rounded">Python • Java • SQL • Flutter • Scikit-learn</span>
                     </div>
                     <div class="flex flex-wrap items-center gap-4 pt-2">
                         <a href="#contact" class="px-6 py-3 bg-gradient-to-r from-pink-500 to-purple-600 text-white font-semibold rounded-lg shadow-lg shadow-pink-500/20 hover:scale-[1.02] transition text-sm">Contact Me</a>
@@ -224,7 +227,7 @@
                 </div>
                 <div class="w-full md:w-[32%] flex justify-center relative z-20">
                     <div class="w-64 h-64 md:w-72 md:h-72 rounded-full overflow-hidden p-2 bg-gradient-to-tr from-purple-600 to-pink-500 hero-image-box">
-                        <img src="my-profile.jpg" alt="Muhammad Shahroz Khalid Portrait" class="w-full h-full object-cover rounded-full">
+                        <img src="my-profile.jpg" alt="Muhammad Shahroz Khalid Portrait" class="w-full h-full object-cover object-top rounded-full">
                     </div>
                 </div>
             </div>
@@ -239,19 +242,19 @@
             <div class="flex flex-col md:flex-row items-center gap-12 max-w-4xl mx-auto">
                 <div class="w-full md:w-1/3 flex justify-center relative">
                     <div class="w-48 h-48 rounded-full overflow-hidden border-2 border-purple-500/30 p-1 bg-slate-900 shadow-2xl relative z-10">
-                        <img src="my-profile.jpg" alt="About Portrait View" class="w-full h-full object-cover rounded-full">
+                        <img src="my-profile.jpg" alt="About Portrait View" class="w-full h-full object-cover object-top rounded-full">
                     </div>
                     <div class="absolute inset-0 w-56 h-56 bg-radial-gradient from-purple-500/20 to-transparent blur-xl rounded-full top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
                 </div>
                 <div class="w-full md:w-2/3 space-y-5 text-slate-300 text-base leading-relaxed text-justify">
                     <p>
-                        I'm a Computer Science undergraduate with a strong academic foundation and a drive to build technology that solves real-world problems at scale. Skilled in building end-to-end applications, I specialize in combining robust logic architectures with responsive client layouts to implement clean product cycles.
+                        I'm a Computer Science undergraduate at Riphah International University with hands-on experience in Software Development, Machine Learning, Flutter, and Backend Development. I recently completed a Data Science internship at 10Pearls, where I engineered an automated, cloud-based air quality forecasting system.
                     </p>
                     <p>
-                        My focus extends into intelligent processing infrastructures, explicitly building pipelines spanning Machine Learning models, Sentiment Analysis modules, and system optimizations. I am consistently engineering layers across Agentic AI frameworks, large language representations (LLMs), and complex application logic patterns.
+                        Proficient in Python, Java, SQL, Flutter, and Scikit-learn, I focus on building end-to-end machine learning pipelines, automated CI/CD data workflows, and cross-platform applications. Currently, I am exploring Agentic AI, Large Language Models (LLMs), Multimodal RAG, and scalable backend architectures.
                     </p>
                     <div class="pt-2 flex justify-center md:justify-start">
-                        <a href="Shahroz Khalid Resum.pdf" download="Shahroz Khalid Resum.pdf" class="px-5 py-2.5 bg-purple-600 hover:bg-purple-700 text-white text-sm font-semibold rounded-lg transition tracking-wide flex items-center gap-2 shadow-md">
+                        <a href="Muhmmad%20Shahroz%20Khalid%20BS%20CS%20Student.Resume.pdf" download="Muhammad_Shahroz_Khalid_Resume.pdf" class="px-5 py-2.5 bg-purple-600 hover:bg-purple-700 text-white text-sm font-semibold rounded-lg transition tracking-wide flex items-center gap-2 shadow-md">
                             <i class="fas fa-download text-xs"></i> Grab My Resume
                         </a>
                     </div>
@@ -266,19 +269,30 @@
                 <hr class="w-24 h-[3px] bg-gradient-to-r from-pink-500 to-purple-500 border-0 mx-auto mt-4 rounded-full">
             </div>
             <div class="max-w-3xl mx-auto space-y-6 border-l border-slate-800 pl-4 sm:pl-6">
+                
                 <div class="timeline-card p-6">
                     <div class="timeline-dot"></div>
                     <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
-                        <div class="w-14 h-14 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-2xl flex-shrink-0"><i class="fas fa-brain"></i></div>
+                        <div class="w-14 h-14 rounded-xl bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center text-2xl flex-shrink-0"><i class="fas fa-database"></i></div>
                         <div class="flex-1 text-center sm:text-left space-y-2">
                             <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-1">
-                                <h3 class="font-bold text-lg text-purple-300 heading-font">Machine Learning Intern</h3>
-                                <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-2.5 py-0.5 rounded-full">Jan 2026 - Apr 2026</span>
+                                <h3 class="font-bold text-lg text-teal-300 heading-font">Data Science Intern — 10Pearls Shine Program</h3>
+                                <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-2.5 py-0.5 rounded-full">Jul 2026 – Sep 2026</span>
                             </div>
-                            <h4 class="text-white font-semibold text-base">CodeAlpha</h4>
-                            <p class="text-sm text-slate-400 font-light leading-relaxed">
-                                Completed AI/ML internship tasks including a language translation desktop app, FAQ chatbot (TF-IDF + NLP), object detection & tracking system (YOLOv8 + ByteTrack), and a customer churn prediction pipeline — all built and deployed end-to-end.
-                            </p>
+                            <h4 class="text-white font-semibold text-base">10Pearls (Remote)</h4>
+                            <ul class="text-sm text-slate-400 font-light leading-relaxed list-disc pl-5 space-y-1.5 text-left">
+                                <li>Built <strong class="text-slate-200 font-medium">Pearls AQI Predictor</strong>, an end-to-end ML system forecasting AQI for the next 3 days across 4 Pakistani cities (Islamabad, Rawalpindi, Lahore, Faisalabad), served through a live multi-page Streamlit dashboard.</li>
+                                <li>Automated an hourly <strong class="text-slate-200 font-medium">GitHub Actions</strong> pipeline fetching weather and pollutant data from Open-Meteo, engineering time, cyclical, and lag features, and storing them in a <strong class="text-slate-200 font-medium">MongoDB Atlas</strong> feature store with duplicate-safe writes (1-year historical backfill).</li>
+                                <li>Automated daily training of Ridge, Random Forest, Gradient Boosting, and Keras neural network models per forecast horizon evaluated with RMSE, MAE, and R&sup2;, saving the best model dynamically to a MongoDB Atlas model registry (GridFS). Gradient Boosting reached <strong class="text-slate-200 font-medium">R&sup2; = 0.65</strong> for next-day forecasts.</li>
+                                <li>Added <strong class="text-slate-200 font-medium">SHAP</strong> feature attribution, EDA views, and hazard alerts; deployed the dashboard on Streamlit Community Cloud.</li>
+                            </ul>
+                            <div class="flex flex-wrap gap-1.5 text-[10px] font-mono text-teal-400/90 pt-2">
+                                <span class="bg-teal-500/10 border border-teal-500/20 px-2 py-0.5 rounded-full">Python</span>
+                                <span class="bg-teal-500/10 border border-teal-500/20 px-2 py-0.5 rounded-full">Scikit-learn &amp; Keras</span>
+                                <span class="bg-teal-500/10 border border-teal-500/20 px-2 py-0.5 rounded-full">MongoDB Atlas</span>
+                                <span class="bg-teal-500/10 border border-teal-500/20 px-2 py-0.5 rounded-full">GitHub Actions</span>
+                                <span class="bg-teal-500/10 border border-teal-500/20 px-2 py-0.5 rounded-full">SHAP &amp; Streamlit</span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -286,15 +300,15 @@
                 <div class="timeline-card p-6">
                     <div class="timeline-dot"></div>
                     <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
-                        <div class="w-14 h-14 rounded-xl bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center text-2xl flex-shrink-0"><i class="fas fa-database"></i></div>
+                        <div class="w-14 h-14 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center text-2xl flex-shrink-0"><i class="fas fa-brain"></i></div>
                         <div class="flex-1 text-center sm:text-left space-y-2">
                             <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-1">
-                                <h3 class="font-bold text-lg text-teal-300 heading-font">Data Science Intern</h3>
-                                <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-2.5 py-0.5 rounded-full">8-Week Internship</span>
+                                <h3 class="font-bold text-lg text-purple-300 heading-font">Machine Learning Intern</h3>
+                                <span class="font-mono text-xs text-slate-400 bg-white/5 border border-white/10 px-2.5 py-0.5 rounded-full">Jan 2026 – Apr 2026</span>
                             </div>
-                            <h4 class="text-white font-semibold text-base">10Pearls</h4>
+                            <h4 class="text-white font-semibold text-base">CodeAlpha</h4>
                             <p class="text-sm text-slate-400 font-light leading-relaxed">
-                                Completed an 8-week Data Science internship, gaining hands-on exposure to real-world data workflows, exploratory data analysis, and building predictive models using Python and ML libraries in a professional team environment.
+                                Completed AI/ML internship tasks including a language translation desktop app, FAQ chatbot (TF-IDF + NLP), object detection &amp; tracking system (YOLOv8 + ByteTrack), and a customer churn prediction pipeline — all built and deployed end-to-end.
                             </p>
                         </div>
                     </div>
@@ -325,33 +339,6 @@
 
             </div>
         </section>
-            <div class="text-center">
-                <span class="font-mono text-xs tracking-widest text-pink-500 uppercase block mb-2">Academic Path</span>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white heading-font tracking-tight">Education</h2>
-                <hr class="w-24 h-[3px] bg-gradient-to-r from-pink-500 to-purple-500 border-0 mx-auto mt-4 rounded-full">
-            </div>
-            <div class="max-w-3xl mx-auto space-y-6 border-l border-slate-800 pl-4 sm:pl-6">
-                <div class="timeline-card p-6">
-                    <div class="timeline-dot blue-dot"></div>
-                    <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
-                        <div class="w-14 h-14 rounded-xl bg-blue-500/10 border border-blue-500/20 text-blue-400 flex items-center justify-center text-2xl flex-shrink-0"><i class="fas fa-graduation-cap"></i></div>
-                        <div class="flex-1 text-center sm:text-left space-y-2">
-                            <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-1">
-                                <h3 class="font-bold text-lg text-blue-300 heading-font">BS Computer Science</h3>
-                                <span class="font-mono text-xs text-blue-400 bg-blue-500/10 border border-blue-500/20 px-2.5 py-0.5 rounded-full">Expected Spring 2027</span>
-                            </div>
-                            <h4 class="text-white font-semibold text-base">Riphah International University, Islamabad</h4>
-                            <p class="text-sm text-slate-400 font-light leading-relaxed">
-                                Building a strong foundation in computer science with focus on AI, software engineering, and system design. Actively applying coursework through real-world projects and internships.
-                            </p>
-                            <p class="text-xs text-slate-400 pt-2 border-t border-slate-800/80 leading-relaxed">
-                                <span class="font-mono font-bold text-slate-300">Relevant Coursework:</span> Artificial Intelligence, Backend Development, Data Structures, Algorithms.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
         <section id="education" class="py-24 space-y-12">
             <div class="text-center">
@@ -374,7 +361,7 @@
                                 Building a strong foundation in computer science with focus on AI, software engineering, and system design. Actively applying coursework through real-world projects and internships.
                             </p>
                             <p class="text-xs text-slate-400 pt-2 border-t border-slate-800/80 leading-relaxed">
-                                <span class="font-mono font-bold text-slate-300">Relevant Coursework:</span> Artificial Intelligence, Backend Development, Data Structures, Algorithms.
+                                <span class="font-mono font-bold text-slate-300">Relevant Coursework:</span> Artificial Intelligence, Data Structures, Algorithms, Backend Development.
                             </p>
                         </div>
                     </div>
@@ -389,20 +376,55 @@
                 <hr class="w-24 h-[3px] bg-gradient-to-r from-pink-500 to-purple-500 border-0 mx-auto mt-4 rounded-full">
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+
+                <div class="project-card p-6 flex flex-col justify-between space-y-4 featured-card">
+                    <div class="project-card-glow"></div>
+                    <span class="featured-badge">Featured</span>
+                    <div class="space-y-3">
+                        <div class="w-11 h-11 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-teal-400 text-lg"><i class="fas fa-wind"></i></div>
+                        <h3 class="project-title text-base">Pearls AQI Predictor</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            End-to-end serverless ML system forecasting 3-day AQI across 4 Pakistani cities. Automated hourly Open-Meteo data ingestion via GitHub Actions into MongoDB Atlas, daily multi-model training (Gradient Boosting R&sup2; = 0.65) with GridFS registry, SHAP explainability, and a live Streamlit dashboard.
+                        </p>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex flex-wrap gap-1.5 text-[10px] font-mono text-pink-400">
+                            <span>Python</span><span>Scikit-learn</span><span>Keras</span><span>MongoDB Atlas</span><span>GitHub Actions</span><span>Streamlit</span>
+                        </div>
+                        <a href="https://github.com/SHEHROZ53531" target="_blank" class="inline-flex items-center gap-1 text-xs font-mono text-violet-400 hover:text-white transition"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
                 
                 <div class="project-card p-6 flex flex-col justify-between space-y-4 featured-card">
                     <div class="project-card-glow"></div>
                     <span class="featured-badge">Featured</span>
                     <div class="space-y-3">
                         <div class="w-11 h-11 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-purple-400 text-lg"><i class="fas fa-chart-line"></i></div>
-                        <h3 class="project-title text-base">ChurnIQ: Customer Churn Prediction</h3>
+                        <h3 class="project-title text-base">ChurnIQ: Telco Customer Churn Prediction</h3>
                         <p class="text-xs text-slate-400 leading-relaxed">
-                            Built an end-to-end ML pipeline using an IBM Watson dataset (7,043 records). Executed matrix conversions using Pandas and NumPy, compressed parameters down to 26 key parameters, and evaluated models to hit an ~80% accuracy and 0.84 AUC. Contains interactive risk-flagging tracking dashboards.
+                            Built an end-to-end ML pipeline on the IBM Watson Telco Churn dataset (7,043 records) with preprocessing, feature engineering, and Logistic Regression, Decision Tree, Random Forest, and Gradient Boosting models. Achieved 80% accuracy (AUC 0.84) with an interactive dashboard for real-time churn analysis.
                         </p>
                     </div>
                     <div class="space-y-3">
                         <div class="flex flex-wrap gap-1.5 text-[10px] font-mono text-pink-400">
-                            <span>Python</span><span>Scikit-Learn</span><span>Pandas</span><span>NumPy</span><span>JS Dashboard</span>
+                            <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>Interactive Dashboard</span>
+                        </div>
+                        <a href="https://github.com/SHEHROZ53531" target="_blank" class="inline-flex items-center gap-1 text-xs font-mono text-violet-400 hover:text-white transition"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card p-6 flex flex-col justify-between space-y-4">
+                    <div class="project-card-glow"></div>
+                    <div class="space-y-3">
+                        <div class="w-11 h-11 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-purple-400 text-lg"><i class="fas fa-graduation-cap"></i></div>
+                        <h3 class="project-title text-base">Student Performance Prediction</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Developed ML models to forecast student academic performance, with exploratory data analysis, feature engineering, and model evaluation to improve reliability and generate insights for early student intervention.
+                        </p>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex flex-wrap gap-1.5 text-[10px] font-mono text-pink-400">
+                            <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>EDA</span>
                         </div>
                         <a href="https://github.com/SHEHROZ53531" target="_blank" class="inline-flex items-center gap-1 text-xs font-mono text-violet-400 hover:text-white transition"><i class="fab fa-github"></i> View on GitHub</a>
                     </div>
@@ -414,46 +436,12 @@
                         <div class="w-11 h-11 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-purple-400 text-lg"><i class="fas fa-mobile-alt"></i></div>
                         <h3 class="project-title text-base">Smart Quiz Mobile Application</h3>
                         <p class="text-xs text-slate-400 leading-relaxed">
-                            Engineered a cross-platform mobile application natively mapped via standard state frameworks using Flutter. Built responsive user interfaces and instant local scoring rules to maximize execution performance.
+                            Built a cross-platform quiz mobile application using Flutter and Dart with a responsive UI, dynamic question loading, state management, and real-time score calculation.
                         </p>
                     </div>
                     <div class="space-y-3">
                         <div class="flex flex-wrap gap-1.5 text-[10px] font-mono text-pink-400">
-                            <span>Flutter</span><span>Dart</span><span>UI/UX Design</span>
-                        </div>
-                        <a href="https://github.com/SHEHROZ53531" target="_blank" class="inline-flex items-center gap-1 text-xs font-mono text-violet-400 hover:text-white transition"><i class="fab fa-github"></i> View on GitHub</a>
-                    </div>
-                </div>
-
-                <div class="project-card p-6 flex flex-col justify-between space-y-4">
-                    <div class="project-card-glow"></div>
-                    <div class="space-y-3">
-                        <div class="w-11 h-11 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-purple-400 text-lg"><i class="fas fa-fingerprint"></i></div>
-                        <h3 class="project-title text-base">Plagiarism Detection System</h3>
-                        <p class="text-xs text-slate-400 leading-relaxed">
-                            Implemented custom evaluation arrays leveraging the Suffix Array pattern matching engine. Optimized sorting routines to reduce text lookup time complexity down to an efficient O(n log n).
-                        </p>
-                    </div>
-                    <div class="space-y-3">
-                        <div class="flex flex-wrap gap-1.5 text-[10px] font-mono text-pink-400">
-                            <span>C++</span><span>Python</span><span>Data Structures</span>
-                        </div>
-                        <a href="https://github.com/SHEHROZ53531" target="_blank" class="inline-flex items-center gap-1 text-xs font-mono text-violet-400 hover:text-white transition"><i class="fab fa-github"></i> View on GitHub</a>
-                    </div>
-                </div>
-
-                <div class="project-card p-6 flex flex-col justify-between space-y-4">
-                    <div class="project-card-glow"></div>
-                    <div class="space-y-3">
-                        <div class="w-11 h-11 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-purple-400 text-lg"><i class="fas fa-hotel"></i></div>
-                        <h3 class="project-title text-base">Travel & Tourism Management</h3>
-                        <p class="text-xs text-slate-400 leading-relaxed">
-                            Designed a high-integrity transactional application equipped with secure driver connectivity mechanisms using Java and SQL. Automates booking pipelines, transaction structures, and records storage tracking modules cleanly.
-                        </p>
-                    </div>
-                    <div class="space-y-3">
-                        <div class="flex flex-wrap gap-1.5 text-[10px] font-mono text-pink-400">
-                            <span>Java</span><span>JDBC</span><span>SQL Server</span>
+                            <span>Flutter</span><span>Dart</span><span>State Management</span>
                         </div>
                         <a href="https://github.com/SHEHROZ53531" target="_blank" class="inline-flex items-center gap-1 text-xs font-mono text-violet-400 hover:text-white transition"><i class="fab fa-github"></i> View on GitHub</a>
                     </div>
@@ -463,7 +451,7 @@
                     <div class="project-card-glow"></div>
                     <div class="space-y-3">
                         <div class="w-11 h-11 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-teal-400 text-lg"><i class="fas fa-camera"></i></div>
-                        <h3 class="project-title text-base">Object Detection & Tracking</h3>
+                        <h3 class="project-title text-base">Object Detection &amp; Tracking</h3>
                         <p class="text-xs text-slate-400 leading-relaxed">
                             Built a real-time object detection and tracking system using YOLOv8 and ByteTrack. Handles multi-object tracking across video streams with custom OpenCV visualization and supports multiple video formats.
                         </p>
@@ -510,6 +498,40 @@
                     </div>
                 </div>
 
+                <div class="project-card p-6 flex flex-col justify-between space-y-4">
+                    <div class="project-card-glow"></div>
+                    <div class="space-y-3">
+                        <div class="w-11 h-11 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-purple-400 text-lg"><i class="fas fa-fingerprint"></i></div>
+                        <h3 class="project-title text-base">Plagiarism Detection System</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Implemented custom evaluation arrays leveraging the Suffix Array pattern matching engine. Optimized sorting routines to reduce text lookup time complexity down to an efficient O(n log n).
+                        </p>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex flex-wrap gap-1.5 text-[10px] font-mono text-pink-400">
+                            <span>C++</span><span>Python</span><span>Data Structures</span>
+                        </div>
+                        <a href="https://github.com/SHEHROZ53531" target="_blank" class="inline-flex items-center gap-1 text-xs font-mono text-violet-400 hover:text-white transition"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card p-6 flex flex-col justify-between space-y-4">
+                    <div class="project-card-glow"></div>
+                    <div class="space-y-3">
+                        <div class="w-11 h-11 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-purple-400 text-lg"><i class="fas fa-hotel"></i></div>
+                        <h3 class="project-title text-base">Travel &amp; Tourism Management</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">
+                            Designed a high-integrity transactional application equipped with secure driver connectivity mechanisms using Java, JDBC, and SQL. Automates booking pipelines, transaction structures, and records storage modules cleanly.
+                        </p>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex flex-wrap gap-1.5 text-[10px] font-mono text-pink-400">
+                            <span>Java</span><span>JDBC</span><span>SQL</span>
+                        </div>
+                        <a href="https://github.com/SHEHROZ53531" target="_blank" class="inline-flex items-center gap-1 text-xs font-mono text-violet-400 hover:text-white transition"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+
             </div>
         </section>
 
@@ -525,7 +547,7 @@
 
                 <div id="skills-row" class="flex overflow-hidden gap-4 py-4">
                     <div class="skill-category min-w-full flex-shrink-0 space-y-5">
-                        <h3 class="skill-cat-title text-center font-bold text-teal-400">Languages & Frameworks</h3>
+                        <h3 class="skill-cat-title text-center font-bold text-teal-400">Programming &amp; Mobile Development</h3>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
                             <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fab fa-python text-lg text-violet-400"></i>Python</div>
                             <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fab fa-java text-lg text-violet-400"></i>Java</div>
@@ -534,28 +556,74 @@
                             <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-mobile-alt text-lg text-violet-400"></i>Dart</div>
                             <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-cubes text-lg text-violet-400"></i>Flutter</div>
                             <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fab fa-html5 text-lg text-violet-400"></i>HTML / CSS</div>
-                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-bolt text-lg text-violet-400"></i>API Dev</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-desktop text-lg text-violet-400"></i>Responsive UI</div>
                         </div>
                     </div>
+
                     <div class="skill-category min-w-full flex-shrink-0 space-y-5">
-                        <h3 class="skill-cat-title text-center font-bold text-teal-400">Core Concepts & AI</h3>
+                        <h3 class="skill-cat-title text-center font-bold text-teal-400">AI / ML &amp; Backend Data</h3>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
                             <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-brain text-lg text-violet-400"></i>Machine Learning</div>
-                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-robot text-lg text-violet-400"></i>Agentic AI</div>
-                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-language text-lg text-violet-400"></i>NLP</div>
-                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-project-diagram text-lg text-violet-400"></i>LLMs</div>
-                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-sitemap text-lg text-violet-400"></i>Data Structures</div>
-                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-calculator text-lg text-violet-400"></i>Algorithms</div>
-                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-network-wired text-lg text-violet-400"></i>System Design</div>
                             <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-chart-pie text-lg text-violet-400"></i>Scikit-learn</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-network-wired text-lg text-violet-400"></i>TensorFlow / Keras</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-language text-lg text-violet-400"></i>NLP &amp; Sentiment</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-magnifying-glass-chart text-lg text-violet-400"></i>SHAP (XAI)</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-leaf text-lg text-violet-400"></i>MongoDB Atlas</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-bolt text-lg text-violet-400"></i>REST APIs &amp; JDBC</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fab fa-github text-lg text-violet-400"></i>GitHub Actions CI/CD</div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category min-w-full flex-shrink-0 space-y-5">
+                        <h3 class="skill-cat-title text-center font-bold text-teal-400">Tools, Concepts &amp; Currently Learning</h3>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-robot text-lg text-pink-400"></i>Agentic AI</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-project-diagram text-lg text-pink-400"></i>LLMs &amp; RAG</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-layer-group text-lg text-pink-400"></i>Deep Learning</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fab fa-react text-lg text-pink-400"></i>React &amp; Node.js</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-sitemap text-lg text-violet-400"></i>DSA &amp; OOP</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-server text-lg text-violet-400"></i>System Design</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fas fa-chart-bar text-lg text-violet-400"></i>Streamlit</div>
+                            <div class="skill-card p-4 rounded-xl text-center text-xs font-medium flex flex-col items-center gap-2"><i class="fab fa-git-alt text-lg text-violet-400"></i>Git / Colab / VS Code</div>
                         </div>
                     </div>
                 </div>
 
                 <button id="scroll-right" class="carousel-btn absolute right-[-20px] top-1/2 -translate-y-1/2 w-11 h-11 rounded-full flex items-center justify-center text-white z-10"><i class="fas fa-chevron-right"></i></button>
                 <div class="carousel-dots flex justify-center gap-2 mt-4" id="carousel-dots">
-                    <span class="dot active w-2 h-2 rounded-full bg-white/20 cursor-pointer transition" data-index="0"></span>
-                    <span class="dot w-2 h-2 rounded-full bg-white/20 cursor-pointer transition" data-index="1"></span>
+                    <span class="dot active w-2 h-2 rounded-full bg-white/20 cursor-pointer transition-all" data-index="0"></span>
+                    <span class="dot w-2 h-2 rounded-full bg-white/20 cursor-pointer transition-all" data-index="1"></span>
+                    <span class="dot w-2 h-2 rounded-full bg-white/20 cursor-pointer transition-all" data-index="2"></span>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="py-24 space-y-12">
+            <div class="text-center">
+                <span class="font-mono text-xs tracking-widest text-pink-500 uppercase block mb-2">Credentials</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white heading-font tracking-tight">Certifications</h2>
+                <hr class="w-24 h-[3px] bg-gradient-to-r from-pink-500 to-purple-500 border-0 mx-auto mt-4 rounded-full">
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-4xl mx-auto">
+                <div class="timeline-card p-5 flex items-center gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-teal-500/10 border border-teal-500/20 text-teal-400 flex items-center justify-center flex-shrink-0"><i class="fas fa-award"></i></div>
+                    <span class="text-sm font-medium text-slate-200">10Pearls Shine Virtual Internship Program 2026 — Data Sciences</span>
+                </div>
+                <div class="timeline-card p-5 flex items-center gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-purple-500/10 border border-purple-500/20 text-purple-400 flex items-center justify-center flex-shrink-0"><i class="fas fa-award"></i></div>
+                    <span class="text-sm font-medium text-slate-200">Mobile Application Development with Flutter</span>
+                </div>
+                <div class="timeline-card p-5 flex items-center gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-pink-500/10 border border-pink-500/20 text-pink-400 flex items-center justify-center flex-shrink-0"><i class="fas fa-award"></i></div>
+                    <span class="text-sm font-medium text-slate-200">Python for Data Science &amp; Artificial Intelligence</span>
+                </div>
+                <div class="timeline-card p-5 flex items-center gap-4">
+                    <div class="w-10 h-10 rounded-lg bg-blue-500/10 border border-blue-500/20 text-blue-400 flex items-center justify-center flex-shrink-0"><i class="fas fa-award"></i></div>
+                    <span class="text-sm font-medium text-slate-200">Java Desktop Application Development</span>
+                </div>
+                <div class="timeline-card p-5 flex items-center gap-4 sm:col-span-2 sm:max-w-md sm:mx-auto w-full">
+                    <div class="w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center flex-shrink-0"><i class="fas fa-award"></i></div>
+                    <span class="text-sm font-medium text-slate-200">Foundations of Automata Theory</span>
                 </div>
             </div>
         </section>
@@ -575,11 +643,19 @@
                     </div>
                     <div class="contact-info-item flex items-center gap-3 text-sm text-slate-400 mt-4">
                         <i class="fab fa-linkedin"></i>
-                        <a href="https://linkedin.com/in/shahroz-khalid-919262332" target="_blank">linkedin.com/in/shahroz-khalid...</a>
+                        <a href="https://linkedin.com/in/shahroz-khalid-919262332" target="_blank">linkedin.com/in/shahroz-khalid-919262332</a>
                     </div>
                     <div class="contact-info-item flex items-center gap-3 text-sm text-slate-400 mt-4">
                         <i class="fas fa-envelope"></i>
                         <a href="mailto:shahrozkhalid397@gmail.com">shahrozkhalid397@gmail.com</a>
+                    </div>
+                    <div class="contact-info-item flex items-center gap-3 text-sm text-slate-400 mt-4">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+923409582892">+92 340 9582892</a>
+                    </div>
+                    <div class="contact-info-item flex items-center gap-3 text-sm text-slate-400 mt-4">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Islamabad, Pakistan</span>
                     </div>
                     <div class="contact-availability mt-6 flex items-center gap-2 text-xs text-emerald-400 font-mono">
                         <span class="avail-dot"></span>
@@ -621,7 +697,7 @@
     <footer class="site-footer mt-12">
         <div class="max-w-6xl mx-auto text-center space-y-4">
             <div class="footer-links flex flex-wrap justify-center gap-4 text-xs font-mono text-slate-500">
-                <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+                <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
             </div>
             <div class="footer-social flex justify-center gap-3 text-slate-500">
                 <a href="https://github.com/SHEHROZ53531" target="_blank" class="w-8 h-8 rounded-lg border border-white/10 bg-white/5 flex items-center justify-center hover:text-teal-400 transition"><i class="fab fa-github"></i></a>
@@ -708,6 +784,7 @@
             const dots = document.querySelectorAll('.dot');
             const leftBtn = document.getElementById('scroll-left');
             const rightBtn = document.getElementById('scroll-right');
+            const totalSlides = row ? row.querySelectorAll('.skill-category').length : 3;
             let index = 0;
 
             function updateSlider(targetIdx) {
@@ -719,13 +796,13 @@
                 }
             }
             if(rightBtn && leftBtn) {
-                rightBtn.addEventListener('click', () => updateSlider((index + 1) % 2));
-                leftBtn.addEventListener('click', () => updateSlider((index - 1 + 2) % 2));
+                rightBtn.addEventListener('click', () => updateSlider((index + 1) % totalSlides));
+                leftBtn.addEventListener('click', () => updateSlider((index - 1 + totalSlides) % totalSlides));
             }
             dots.forEach(d => d.addEventListener('click', () => updateSlider(parseInt(d.dataset.index))));
 
             // Dynamic Subtitle Word Typing Animation
-            const words = ["Shahroz Khalid.", "an AI/ML Developer.", "a Software Engineer."];
+            const words = ["Shahroz Khalid.", "an AI/ML Developer.", "a Data Scientist.", "a Flutter & Backend Dev."];
             let wordIdx = 0, typeTimer, heroNameTarget = document.querySelector('.typing');
             
             function runTyping() {
